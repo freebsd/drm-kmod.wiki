@@ -47,6 +47,13 @@ drm-kmod
 `-- scripts # Helper scripts.
 ```
 
+There is a `linuxkpi` directory at the root of the repository as well. It used
+to contain a part of the *linuxkpi* source code. Nowadays, we make all changes
+in the FreeBSD source tree, to ensure it can be used and it works with other
+drivers. The remaining directory in `drm-kmod` can be used temporarily while
+working on the drivers to make iterations faster, but it should not be use for
+long term.
+
 ## Requirements
 
 You need to be familiar with the compilation and use of a FreeBSD kernel
@@ -117,7 +124,7 @@ unsupported yet of course.
 ## Get patches from Linux
 
 We try to port drivers from the immediate next version of Linux. This is easier
-to review and debug, and allowe to ship more often.
+to review and debug, and allow to ship more often.
 
 The commands below will take the update from Linux 6.6 to 6.7 as an example.
 
@@ -130,7 +137,7 @@ The commands below will take the update from Linux 6.6 to 6.7 as an example.
     ```
 
     Switching to the target tag is not strictly necessary because the helper
-    script uses giver references, not the actual working copy. But it can be
+    script uses given references, not the actual working copy. But it can be
     useful later if you need to look at the matching Linux source code.
 
 2. Go to your `drm-kmod` clone:
