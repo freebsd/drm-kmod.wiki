@@ -271,7 +271,7 @@ as well as other drivers (like WiFi devices). Therefore, try to make the change
 in a backward-compatible way.
 
 Also, isolate all your changes to *linuxkpi* in atomic commits. They will have
-to be submitted and reviewed individially.
+to be submitted and reviewed individually.
 
 If you do have to make a FreeBSD-specific change in the drivers — for instance
 because you want to comment out lines that are simply irrelevant of FreeBSD —,
