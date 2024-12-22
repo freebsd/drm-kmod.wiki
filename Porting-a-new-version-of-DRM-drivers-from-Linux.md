@@ -196,8 +196,11 @@ script automates part of the loop:
 3. It goes back to step 1 until all patches are applied
 
 ```sh
+env SYSDIR=/path/to/freebsd-src/sys \
 ./scripts/drmpatch /path/to/patches-6.7
 ```
+
+Note that you may need to set `$SYSDIR` as well because `drmpatch` wants to compile the drivers.
 
 The next few paragraphs go through the different outcomes.
 
