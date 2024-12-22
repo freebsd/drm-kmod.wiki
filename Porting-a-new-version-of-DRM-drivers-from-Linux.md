@@ -65,6 +65,11 @@ Please [read the "Install from sources"
 instructions](https://github.com/freebsd/drm-kmod/edit/master/README.md#installing-from-sources)
 and make sure this works for you first.
 
+Finally, the helper scripts used later depend on GNU patch and GNU sed:
+```sh
+sudo pkg install patch gsed
+```
+
 ## Prepare the environment
 
 It is recommended to install and use a separate kernel and drivers during
