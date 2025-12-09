@@ -82,7 +82,7 @@ porting, separate from your stable kernel. There is also a great chance that
 
     ```sh
     git clone https://git.FreeBSD.org/src.git /path/to/freebsd-src
-    cd /path/to/freebse-src
+    cd /path/to/freebsd-src
     ```
 
 2. Compile the kernel:
