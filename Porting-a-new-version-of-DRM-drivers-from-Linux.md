@@ -9,7 +9,7 @@ To make the porting effort as clear and transparent as possible, we take
 individual Git commits to Linux’ DRM drivers and replay them in the `drm-kmod`
 repository.
 
-The use of *linuxpki* is critical here because it allows to keep the drivers as
+The use of *linuxkpi* is critical here because it allows to keep the drivers as
 close as possible to their upstream copy in Linux and make it easier to update
 them to a later version.
 
